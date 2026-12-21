@@ -47,8 +47,8 @@ PRODUCT_NAME := lineage_on7xreflte
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="on7xreflteub-user 9 PPR1.180610.011 G611MUBSACUG1 release-keys" \
-    PRODUCT_NAME="on7xreflteub"
+    BuildDesc="on7xreflteub-user 9 PPR1.180610.011 G611MUBSACUG1 release-keys" \
+    SystemName=on7xreflteub
 
 # Set the build fingerprint
 BUILD_FINGERPRINT := samsung/on7xreflteub/on7xreflte:9/PPR1.180610.011/G611MUBSACUG1:user/release-keys
